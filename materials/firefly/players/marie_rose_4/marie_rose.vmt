@@ -1,0 +1,17 @@
+patch
+{
+	include "materials/models/survivors/survivors_it_shared.vmt"
+	insert
+{
+	"$basetexture" "firefly/players/marie_rose_4/marie_rose"
+	"$nodecal" 1
+	"$nocull" 1
+	"$normalmapalphaenvmapmask" "1"
+	"$halflambert" "1"
+	"$phong" "1"
+	"$phongboost"	".1"
+	"$phongexponent" "5"
+	"$phongalbedotint" "1"
+	"$phongfresnelranges"	"[.1 1 1]"
+}
+}
