@@ -1,0 +1,6 @@
+"vertexlitGeneric"
+{
+	"$basetexture" "firefly/players/shared_texture3/combined"
+	"$translucent" 1
+	$nodecal 1
+}

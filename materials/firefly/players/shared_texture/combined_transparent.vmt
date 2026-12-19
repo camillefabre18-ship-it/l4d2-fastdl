@@ -1,0 +1,11 @@
+patch
+{
+	include "materials/models/survivors/survivors_it_shared.vmt"
+	insert
+{
+	"$basetexture" "firefly/players/shared_texture/combined"
+	"$translucent" 1
+	"$ambientocclusion" "1"
+	"$nodecal" "1"
+}
+}
